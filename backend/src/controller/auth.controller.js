@@ -78,7 +78,6 @@ async function registerUserController (req, res){
  * - User Login Controller
  * - POST /api/auth/Login
  */
-
 async function loginUserController(req, res){
     const {email, password} = req.body
 
