@@ -108,6 +108,16 @@ const TransactionDetailsModal = ({ transaction, onClose }) => {
               </dd>
             )}
           </div>
+
+          {transaction?.status === "FAILED" || transaction?.status === "REJECTED" ? (
+            <div className="flex justify-between gap-4">
+              <dt className="text-slate-400">Failure reason</dt>
+
+              <dd className="text-xs text-red-600">
+                {transaction?.failureCode}
+              </dd>
+            </div>
+          ) : null}
         </dl>
       </article>
     </div>
