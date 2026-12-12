@@ -400,8 +400,10 @@ async function getAdminTransactionsController(req, res) {
             const matchingAccountIds = await accountModel.find({
                 $or:[
                     {accountName: {$regex: safeSearch, $options: "i"}},
-                    {accountNumber: {$regex: safeSearch, $options: "i"}}
-                ]
+                    {accountNumber: {$regex: safeSearch, $options: "i"}},
+                    {user: {$in: matchingCustomerIds}}
+
+                ],
             }).distinct("_id")
 
             filter.$or = [

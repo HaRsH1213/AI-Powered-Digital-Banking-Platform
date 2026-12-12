@@ -26,7 +26,7 @@ async function authMiddleware(req, res, next){
         req.user = user
         return next()
 
-    }catch(err){
+    }catch{
         return res.status(401).json({
             message: "Unauthorized access, token is missing"
         })
@@ -69,9 +69,9 @@ async function authSystemUserMiddleware(req, res, next){
         req.user = user
         return next()
 
-    } catch(err){
+    } catch{
         return res.status(401).json({
-            message: "Unauthorized access, token is missing p"
+            message: "Unauthorized access, token is missing or invalid"
         })
 
     }

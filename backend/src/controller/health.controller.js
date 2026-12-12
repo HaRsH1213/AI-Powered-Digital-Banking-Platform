@@ -6,7 +6,7 @@ async function healthCheck(req, res) {
             timestamp: new Date().toISOString()
         })
         
-    } catch (error) {
+    } catch {
         res.status(500).json({
             status: "failed",
             service: "NovaBank API",

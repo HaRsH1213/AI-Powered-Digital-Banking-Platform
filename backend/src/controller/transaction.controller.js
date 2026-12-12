@@ -3,7 +3,6 @@ const ledgerModel = require("../models/ledger.model")
 const accountModel = require("../models/accounts.model")
 const mongoose = require("mongoose")
 const emailService = require("../services/email.service")
-const userModel = require("../models/user.model")
 const getIndianTimeZone = require("../utils/indianTimeZone")
 const notificationService = require("../services/notification.service")
 
