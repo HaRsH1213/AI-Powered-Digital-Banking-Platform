@@ -27,6 +27,7 @@ const transactionRouter = require("./routes/transaction.routes")
 const receiverRouter = require("./routes/receiver.routes")
 const notificationRouter = require("./routes/notification.routes")
 const adminRouter = require("./routes/admin.routes")
+const healthRouter = require("./routes/health.routes")
 
 
 /**
@@ -38,5 +39,6 @@ app.use("/api/transaction", transactionRouter)
 app.use("/api/receiver", receiverRouter)
 app.use("/api/notifications", notificationRouter)
 app.use("/api/admin", adminRouter)
+app.use("/api",healthRouter) // Health check route
 
 module.exports = app
