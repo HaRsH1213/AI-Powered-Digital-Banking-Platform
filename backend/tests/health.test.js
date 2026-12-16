@@ -1,5 +1,4 @@
 const request = require("supertest")
-const request = require("supertest")
 
 jest.mock("../src/services/email.service", () => ({
   sendEmailVerificationOtpEmail: jest.fn(),
