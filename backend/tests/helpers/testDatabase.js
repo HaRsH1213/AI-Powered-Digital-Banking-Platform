@@ -11,9 +11,9 @@ function useTestDataBase() {
                 storageEngine: "wiredTiger"
 
             }
-        })
+        }, 120000)
 
-        await mongoose.connect(mongoReplSet.getUri())
+        mongoose.connect(mongoReplSet.getUri())
     })
 
     afterEach(async () => {
